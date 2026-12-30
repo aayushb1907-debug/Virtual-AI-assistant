@@ -54,7 +54,7 @@ virtual-ai-assistant/
 | `help` | Show all supported commands |
 | `exit` / `quit` / `bye` | Exit the assistant gracefully |
 
-## Conceptual Mapping (for Mentor Review)
+## Conceptual Mapping 
 - **Rule-Based AI:** `main.py` routes normalized text using explicit keyword rules.
 - **ML Analogy (Classification & Decision Trees):** `recommend_activity()` in `ai_concepts.py` classifies the current hour into an activity category using branching conditions.
 - **DL Analogy (Perceptron / Forward Propagation):** `perceptron_demo()` in `ai_concepts.py` calculates `z = x1*w1 + x2*w2 + b` and applies a step activation function.
